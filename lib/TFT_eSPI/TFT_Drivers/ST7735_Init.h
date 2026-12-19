@@ -228,8 +228,14 @@
         commandList(Rcmd1);
         if (tabcolor == INITR_GREENTAB) {
             commandList(Rcmd2green);
+            #ifdef ST7735_ZERO_OFFSET
+            colstart = 0;
+            rowstart = 0;
+        #else
             colstart = 2;
             rowstart = 1;
+        #endif
+            
         } else if (tabcolor == INITR_GREENTAB2) {
             commandList(Rcmd2green);
             writecommand(ST7735_MADCTL);

@@ -42,6 +42,8 @@ on:
           - "esp32-st7735-128x160"
           - "esp32-st7735-128x160-green"
           - "esp32-st7735-128x160-red"
+          - "esp32-st7735-128x160-green2"
+          - "esp32-st7735-128x160-green3"
           - "esp-wroom32-ili9341"
           - "esp-wroom32-st7789"
           - "freenove-fnk0103"
